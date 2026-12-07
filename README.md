@@ -1,6 +1,6 @@
-# Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages
+# Conditional utility of LLM-generated data augmentation for binary sentiment classification across multiple languages
 
-Research code and redistribution-safe reproducibility materials accompanying the manuscript **“Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages.”**
+Research code and redistribution-safe reproducibility materials accompanying the manuscript **“Conditional utility of LLM-generated data augmentation for binary sentiment classification across multiple languages.”**
 
 The study asks a deliberately narrow question: when labeled real data are limited, do LLM-generated examples provide useful training information beyond the ordinary benefit of increasing training-set size? Five binary sentiment-classification settings are evaluated across English, Korean, Bengali, Hausa, and Malayalam using paired comparisons among a fixed real-only **Base**, a same-size **Matched All-real** control, and a real-synthetic **Hybrid** condition.
 
@@ -347,8 +347,20 @@ This repository is provided for research, methodological inspection, and reprodu
 
 ## Citation
 
-Please cite the associated manuscript when using or discussing this code:
+If you use this code in your research, please cite the following paper:
 
-> Jungyeol Ko, Haseung Ryu, Seongil Han, and Paul D. Yoo. “Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages.”
+> Ko, J., Ryu, H., Han, S., & Yoo, P. D. (2026).
+> Conditional utility of LLM-generated data augmentation for binary sentiment classification across multiple languages.
+> *Scientific Reports*.
+> https://doi.org/10.1038/s41598-026-83420-7
 
-Full bibliographic information will be added after publication.
+```bibtex
+@article{ko2026conditional,
+  title   = {Conditional utility of LLM-generated data augmentation for binary sentiment classification across multiple languages},
+  author  = {Ko, Jungyeol and Ryu, Haseung and Han, Seongil and Yoo, Paul D.},
+  journal = {Scientific Reports},
+  year    = {2026},
+  doi     = {10.1038/s41598-026-83420-7},
+  url     = {https://doi.org/10.1038/s41598-026-83420-7}
+}
+```
